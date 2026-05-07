@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <title>词锋 · 职场四级突围</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>词锋 · 职场四级突围</h1>
+
+    <div id="home">
+      <p>选择难度开始挑战</p>
+      <button onclick="startGame('初级')">初级</button>
+      <button onclick="startGame('中级')">中级</button>
+      <button onclick="startGame('高级')">高级</button>
+    </div>
+
+    <div id="game" class="hidden">
+      <div class="top-bar">
+        <span id="level">Lv.1</span>
+        <span id="lives">❤️❤️❤️</span>
+        <span id="timer">60s</span>
+      </div>
+
+      <div class="card">
+        <h2 id="meaning"></h2>
+        <p id="example"></p>
+        <p id="hint" class="hint hidden"></p>
+      </div>
+
+      <input type="text" id="input" placeholder="请输入单词拼写" />
+      <button onclick="checkAnswer()">提交</button>
+    </div>
+
+    <div id="report" class="hidden">
+      <h2>🎉 通关报告</h2>
+      <p id="summary"></p>
+      <ul id="wrongWords"></ul>
+      <button onclick="location.reload()">再来一次</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
